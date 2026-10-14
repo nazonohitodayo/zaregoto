@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=DotGothic16&family=Hachi+Maru+Pop&family=Noto+Sans+JP:wght@100..900&family=Yuji+Syuku&family=Yusei+Magic&display=swap"
+		rel="stylesheet">
+
+	<title>暇なんですね</title>
+
+	<style>
+
+		html,
+		body {
+			height: 100%;
+			margin: 0;
+		}
+
+		body {
+			font-family: "Noto Sans JP", sans-serif;
+			background-image: url(img/tairu.jpg);
+			background-repeat: no-repeat;
+			background-position: center;
+			height: 100vh;
+			width: 100%;
+			background-size: cover;
+		}
+		.title {
+			font-family: "Yuji Syuku", serif;
+			font-weight: 400;
+			font-size: 100px;
+			text-align: center;
+			color: #863139;
+		}
+
+		.subttl_1 {
+			font-family: "DotGothic16", sans-serif;
+			font-weight: 400;
+			font-size: 50px;
+			text-align: center;
+		}
+
+		.imp2 {
+			font-family: "Noto Sans JP", sans-serif;
+			font-weight: bold;
+			color: #FE347E;
+			font-size: 120%;
+		}
+
+		.maehuri {
+			font-family: "Hachi Maru Pop", cursive;
+			font-weight: 400;
+			text-align: center;
+			font-size: 30px;
+		}
+
+		.imp {
+			font-family: "Noto Sans JP", sans-serif;
+			font-weight: bold;
+			color: #FE347E;
+		}
+
+		
+		.line {
+			background: linear-gradient(transparent 80%, #FE347E 80%);
+			padding: 0 2px;
+			font-family: "Yuji Syuku", serif;
+		}
+
+		/* これは独自のボタンの色やフォントを設定する処理です */
+        .btn-exit8 {
+            background-color: #FFE100;
+            border-color: #FFE100; /* 枠線の色を背景色に合わせます */
+            font-family: "BIZ UDPGothic", sans-serif;
+            color: black;
+        }
+
+        /* これはボタンにマウスを合わせたときや、クリック（フォーカス）したときに色が消えないように固定する処理です */
+        .btn-exit8:hover,
+        .btn-exit8:focus,
+        .btn-exit8:active {
+            background-color: #FFE100;
+            border-color: #FFE100;
+            color: black;
+            box-shadow: none; /* Bootstrap特有のクリック時の影や光彩を消します */
+        }
+
+		/* これは音量調節バーの幅を文字列や全体のバランスに合わせて調整する処理です */
+        #volumeRange {
+            width: 300px; /* お好みの長さに変更してください */
+            max-width: 100%; /* 画面が狭いときに画面からはみ出さないようにする処理です */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+		/* これは独自のボタンの色やフォントを設定する処理です */
+        .btn-exit9 {
+            background-color: #FFE100;
+            border-color: #FFE100; /* 枠線の色を背景色に合わせます */
+            font-family: "BIZ UDPGothic", sans-serif;
+            color: black;
+			text-decoration: none;
+        }
+
+        /* これはマウスを合わせたとき（ホバー時）の色を変更する処理です */
+        .btn-exit9:hover {
+            background-color: #FFE100; /* ホバーしたときに変えたい色（例：少し濃い黄色）を指定します */
+            border-color: #FFE100;
+           	color: #041C64;
+			text-decoration: underline;
+			font-weight: bold;
+			
+        }
+
+        /* これはボタンをクリックしたとき（フォーカス・アクティブ時）に影を消し、色を安定させる処理です */
+        .btn-exit9:focus,
+        .btn-exit9:active {
+            background-color: #FFE100; /* クリック中もホバー時と同じ色に合わせると自然です */
+            border-color: #FFE100;
+            color: black;
+            box-shadow: none; /* Bootstrap特有のクリック時の影や光彩を消します */
+        }
+
+		/* これは音量調節バーの幅を文字列や全体のバランスに合わせて調整する処理です */
+        #volumeRange {
+            width: 300px; /* お好みの長さに変更してください */
+            max-width: 100%; /* 画面が狭いときに画面からはみ出さないようにする処理です */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+		footer {
+
+			font-family: "DotGothic16", sans-serif;
+			color: #041C64;
+		}
+
+	</style>
+</head>
+<body>
+	<div class="title">
+		暇だったのですね
+	</div>
+	<div class="subttl_1">実は<span class="imp2">裏サイト</span>だったのです</div>
+	<div class="maehuri">
+		特に意味はありません。
+	</div>
+	<div class="container mt-5 text-center">
+		<!-- これは1つ目の音楽ファイルを読み込む処理です -->
+		<audio id="music1" src="bgm/smetana_moldau.mp3"></audio>
+		<!-- これは1つ目の音楽を再生・停止するためのボタンです -->
+		<button id="play-btn1" class="btn btn-exit8 btn-lg">押してみよう</button>
+	</div>
+	
+	<div class="container mt-5 text-center">
+		<!-- これは2つ目の音楽ファイルを読み込む処理です -->
+		<i class="bi bi-volume-up"></i><audio id="music2" src="bgm/beethoven_symphony5_1.mp3"></audio>
+		<label for="volumeRange" class="form-label">音量</label>
+		<input type="range" class="form-range" min="0" max="100" step="1" id="volumeRange">
+	
+		<!-- これは2つ目の音楽を再生・停止するためのボタンです -->
+		<div class="container mt-5 text-center">
+		<button id="play-btn2" class="btn btn-danger btn-lg">押してみよう</button>
+		<button class="btn"></button>
+	</div>
+	<div class="container mt-5 text-center">
+		<a class="btn btn-exit9 btn-lg" href="index.html">戻る</a>
+	</div>
+	<div class="container mt-5 text-center">
+		<a class="btn btn-exit9 btn-lg" href=" https://nazonohitodayo.github.io/my-retro-site/zannen.html">進んでみる</a>
+	</div>
+	<footer>
+		<div class="container mt-5 text-center">
+			<footer>
+				<small>&copy; 2026 kanikb1007ko with nazonohitodayo</small>
+			</footer>
+		</div>
+	<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+	const music1 = document.getElementById('music1');
+	const playBtn1 = document.getElementById('play-btn1');
+	const music2 = document.getElementById('music2');
+	const playBtn2 = document.getElementById('play-btn2');
+	const volumeRange = document.getElementById('volumeRange');
+
+	/* これは1つ目のボタンが押されたとき、再生中なら止め、停止中なら音楽2を止めて音楽1を再生する処理です */
+	playBtn1.addEventListener('click', () => {
+		if (!music1.paused) {
+			music1.pause(); /* すでに再生中なら一時停止します */
+		} else {
+			music2.pause(); /* もう一方の音楽を停止します */
+			music2.currentTime = 0;
+			music1.play();  /* 音楽1を再生します */
+		}
+	});
+
+	/* これは2つ目のボタンが押されたとき、再生中なら止め、停止中なら音楽1を止めて音楽2を再生する処理です */
+	playBtn2.addEventListener('click', () => {
+		if (!music2.paused) {
+			music2.pause(); /* すでに再生中なら一時停止します */
+		} else {
+			music1.pause(); /* もう一方の音楽を停止します */
+			music1.currentTime = 0;
+			music2.play();  /* 音楽2を再生します */
+		}
+	});
+
+	/* これはボリュームスライダーで両方の音楽の音量を変更する処理です */
+	volumeRange.addEventListener('input', () => {
+		const vol = volumeRange.value / 100;
+		music1.volume = vol;
+		music2.volume = vol;
+	});
+</script>
+</body>
+</html>

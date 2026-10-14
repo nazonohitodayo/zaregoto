@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=DotGothic16&family=Hachi+Maru+Pop&family=Noto+Sans+JP:wght@100..900&family=Yuji+Syuku&family=Yusei+Magic&display=swap"
+		rel="stylesheet">
+	<title>戯言 Zaregoto </title>
+
+	<style>
+		/* これはHTMLとbodyの高さを画面全体に合わせ、デフォルトの余白を消去する処理です */
+		html,
+		body {
+			height: 100%;
+			margin: 0;
+		}
+
+		/* これは背景画像や全体のフォントを設定する処理です */
+		body {
+			font-family: "Noto Sans JP", sans-serif;
+			background-image: url(img/hibiware.jpg);
+			background-repeat: no-repeat;
+			background-position: center;
+			height: 100vh;
+			width: 100%;
+			background-size: cover;
+		}
+
+		/* これはメインタイトルの見た目を整える処理です */
+		.title {
+			font-family: "Yuji Syuku", serif;
+			font-weight: 400;
+			font-size: 100px;
+			text-align: center;
+		}
+
+		/* これはサブタイトル1の見た目を整える処理です */
+		.subttl_1 {
+			font-family: "DotGothic16", sans-serif;
+			font-weight: 400;
+			font-size: 50px;
+			text-align: center;
+		}
+
+		/* これはサブタイトル2の見た目を整える処理です */
+		.subttl_2 {
+			font-family: "Hachi Maru Pop", cursive;
+			font-weight: 400;
+			font-size: 50px;
+			text-align: center;
+		}
+
+		/* これは前ふり文章の見た目を整える処理です */
+		.maehuri {
+			font-family: "Hachi Maru Pop", cursive;
+			font-weight: 400;
+			text-align: center;
+			font-size: 30px;
+		}
+
+		/* これは強調文字の色を設定する処理です */
+		.imp {
+			font-family: "Noto Sans JP", sans-serif;
+			font-weight: bold;
+			color: #FE347E;
+		}
+
+		/* これは見出しの蛍光ペン風の背景線を引く処理です */
+		.line {
+			background: linear-gradient(transparent 80%, #FE347E 80%);
+			padding: 0 2px;
+			font-family: "Yuji Syuku", serif;
+		}
+
+		/* これは1つ目のカード内のリンクの色とホバー時の動きを設定する処理です */
+		.card-body a {
+			color: #212529;
+			text-decoration: none;
+		}
+
+		.card-body a:hover {
+			text-decoration: underline;
+			color: #041C64;
+		}
+
+		/* これはリストのデフォルトの点を消去する処理です */
+		li {
+			list-style: none;
+		}
+
+		/* これは2つ目のカード内のリンクの色とホバー時の動きを設定する処理です */
+		.card2 a {
+			color: #212529;
+			text-decoration: none;
+		}
+
+		.card2 a:hover {
+			text-decoration: underline;
+			color: #f5bf42;
+		}
+
+		/* これは2つ目のカード内の強調文字サイズと色を設定する処理です */
+		.imp2 {
+			font-family: "Noto Sans JP", sans-serif;
+			font-weight: bold;
+			color: #FE347E;
+			font-size: 120%;
+		}
+
+		/* これは3つ目のカード内のリンクの色とホバー時の動きを設定する処理です */
+		.card3 a {
+			color: #212529;
+			text-decoration: none;
+		}
+
+		.card3 a:hover {
+			text-decoration: underline;
+			color: #03fcc2;
+		}
+
+		/* これはアラートの背景を完全に透明にして、背面のひび割れ画像を透けさせる処理です */
+		.alert {
+			background-color: transparent !important;
+			--bs-alert-bg: transparent !important;
+			border-color: rgba(0, 0, 0, 0.15);
+			color: #212529;
+		}
+
+		.link {
+			font-family: "DotGothic16", sans-serif;
+			font-weight: 400;
+			font-size: 120%;
+			background: linear-gradient(transparent 80%, #FE347E 80%);
+			padding: 0 2px;
+		}
+
+		/* これはTwitterアイコンの色を青く、サイズを調整する処理です */
+		
+		.twitter-icon {
+    	
+		color: #1da1f2; /* ここで青色を指定します */
+    	font-size: 24px; /* アイコンの大きさを調整します */
+		
+		}
+
+		footer {
+
+			font-family: "DotGothic16", sans-serif;
+		}
+	</style>
+</head>
+
+<body>
+
+	<div class="title">
+		戯言
+	</div>
+	<div class="subttl_1">Zaregoto</div>
+	<div class="subttl_2">ざれごと</div>
+	<div class="maehuri">
+		このサイトでは「戯言」と言う名の<span class="imp">「自己紹介」</span>を行います。
+	</div>
+
+	<div class="container mt-5">
+		<div class="row">
+			<div class="col-md-4">
+				<div class="card h-100">
+					<div class="card-body">
+						<h5 class="card-title"><span class="line">興味のある物事その1</span></h5>
+						<div class="card-text">
+							<a href="https://www.youtube.com/@weathernews" target="_blank" rel="noopener"
+								aria-label="ウェザーニュース YouTube公式チャンネル（新しいタブで開きます）">
+								"ウェザーニュースLiVE"<img src="img/box-arrow-up-right.svg" alt="icon">
+								<small>(新しいタブで開きます)</small>
+							</a>や、<span class="imp">“切り抜き動画”</span>を観たりします。<br>
+
+							<h6 class="card-subtitle mt-3"><span class="line">好きなキャスターさんは？</span></h6>
+							<small>(敬称略/リンクは新しいタブで開きます)</small><br>
+
+							<ul class="ps-0 mt-2">
+								<li><a href="https://weathernews.jp/wnl/caster/yamagishi.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">山岸愛梨🍙</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/matsuyuki.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">松雪彩花🎀</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/shirai.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">白井ゆかり🦀</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/kobayashi.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">小林李衣奈🐹</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/uozumi.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">魚住茉由🐟️</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/ogawa.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">小川千奈🍘</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/aohara.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">青原桃香🍑📍</a></li>
+								<li><a href="https://weathernews.jp/wnl/caster/matsumoto.html" target="_blank"
+										rel="noopener" aria-label="キャスタープロフィール">松本真央🦉</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="card h-100 card2">
+					<div class="card-body">
+						<h5 class="card-title"><span class="line">興味のある物事その2</span></h5>
+						<h6 class="card-subtitle mb-2 text-body-secondary"><span class="line">他にどんな動画を観ますか？</h6>
+						<div class="card-text">
+							主に視聴するチャンネルを列挙します。<small>(敬称略)</small><br>
+							<ul class="ps-0 mt-2">
+								<li><a href="https://www.youtube.com/@QuizKnock" target="_blank" rel="noopener"
+										aria-label="リンク">QuizKnock</a></li>
+								<li><a href="https://www.youtube.com/@QKkaigi" target="_blank" rel="noopener"
+										aria-label="リンク">QuizKnock会議中【サブチャンネル】</a></li>
+								<li><a href="https://www.youtube.com/@capriccio" target="_blank" rel="noopener"
+										aria-label="リンク">カプリティオチャンネル
+									</a>
+								</li>
+								<li><a href="https://www.youtube.com/@lalatuune" target="_blank" rel="noopener"
+										aria-label="リンク">ララチューン【ラランド公式】</a>
+								</li>
+								<li><a href="https://www.youtube.com/@ryokuoushokushakai" target="_blank" rel="noopener"
+										aria-label="リンク">緑黄色社会
+									</a>(後述) <span class="imp2">など</span>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div><!-- カード2個目終わり -->
+			<div class="col-md-4">
+				<div class="card h-100 card3">
+					<div class="card-body">
+						<h5 class="card-title"><span class="line">興味のある物事その3</span></h5>
+						<h6 class="card-subtitle mb-2 text-body-secondary"><span class="line">他に興味や関心のある物事は？</h6>
+						<div class="card-text">
+							<ul class="ps-0 mt-2">
+								<li><a href="https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%AE%A4%E5%93%B2%E5%93%89"
+										target="_blank" rel="noopener" aria-label="リンク">TKサウンド</a>愛好家<br>
+									<small>※その他の90年代J-POPも好きです</small>
+								</li>
+								<li><a href="https://avex.jp/ai/" target="_blank" rel="noopener"
+										aria-label="リンク">大塚愛</a></li>
+								<li><a href="https://www.ryokushaka.com/" target="_blank" rel="noopener"
+										aria-label="リンク">緑黄色社会</a></li>
+								<li>♪洋楽を聞く<br>
+									<small>(2025年に<a href="https://www.youtube.com/watch?v=9AjkUyX0rVw" target="_blank"
+											rel="noopener" aria-label="リンク">『We Are the World』</a>を聞いたことがきっかけ)</small>
+								</li>
+								<li>読書<br><small>(主にミステリー系)</small></li>
+								<li>ナンプレ<small>(人によっては“数独”とも言う)</small><span class="imp2">など</span>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div><!-- カード3個目終わり -->
+		</div>
+	</div>
+
+	<div class="container mt-5">
+		<span class="link">Link</span>
+		<div class="card-body">
+			<!-- これはBootstrap Iconsのアイコンフォントを使ってTwitterリンクを表示する処理です -->
+			<a href="https://x.com/kanikb1007ko">
+				<i class="bi bi-twitter twitter-icon"></i> X(旧Twitter)
+			</a>
+			<a href="https://nazonohitodayo.github.io/modern-site/" alt="非公式サイト"><button type="button" class="btn btn-primary btn-lg">非公式サイト</button></a>
+		</div>
+	</div>
+	<div class="container mt-5">
+		<!-- Twitter埋込みコード -->
+		<a class="twitter-timeline" data-lang="ja" data-theme="dark" href="https://x.com/kanikb1007ko?ref_src=twsrc%5Etfw">Posts
+			by kanikb1007ko</a>
+		
+		<!-- これはTwitter（X）のウィジェット用JavaScriptを非同期で読み込み、タイムラインを動的に表示させる処理です -->
+		<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+	</div>
+	
+	<footer>
+		<div class="text-center">
+			<div class="container mt-5"><a href="hima.html" class="btn btn-info btn-sm">暇ですか</a></div>
+			
+			<small>&copy; 2026 kanikb1007ko with nazonohitodayo</small>
+		</div>
+	</footer>
+<!-- Twitter埋込みコード -->
+
+	<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
